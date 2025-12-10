@@ -1,0 +1,167 @@
+*{
+  font-weight: 900;
+  font-family: 'Times New Roman', Times, serif;
+}
+body {
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+  font-family: "Poppins", sans-serif;
+  background-color: #f8f9ff;
+}
+
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+.skillimg
+{
+  height: 100px;
+  width: 100px;
+  object-fit: contain;
+  margin: 0 auto;
+  padding: 10px;
+  display: block;
+}
+
+
+
+.hero-section {
+  height: 500px;
+  background: linear-gradient(to right, rgb(250, 23, 23),rgb(247, 247, 18));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white !important;
+  border-image: linear-gradient(to right, rgb(250, 23, 23),rgb(247, 247, 18));
+}
+
+.navbar a{
+  color: white !important;
+}
+.hero-section h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  animation: fadeUp 1s ease;
+  color: white;
+}
+
+.hero-section p {
+  font-size: 1rem;
+  margin-bottom: 20px;
+  animation: fadeUp 1.5s ease;
+  color: black;
+}
+
+.hero-section button {
+  animation: fadeUp 2s ease;
+}
+.buttonofhero{
+  background-color: black;
+  border-radius: 10px;
+  transform: rotate(1,2);
+  font-weight: 600;
+  border: 1px solid white !important;
+}
+
+.highlight {
+  color: white;
+  text-shadow: 1px 1px  2px black;
+
+}
+
+#about {
+  animation: fadeUp 1s ease;
+}
+
+#about img {
+  width: 220px;
+  height: 430px;
+  border-radius:25px;   
+  object-fit: cover;
+  animation: float 4s ease-in-out infinite;
+  filter: brightness(0.8);
+  box-shadow: 2px 2px 30px 1px black;
+}
+#about h1,#contact h1,#skills h1,#certificate h2{
+  font-weight: 700;
+  font-size: 25px;
+  color: white;
+  text-shadow: 1px 3px 3px black;
+}
+.py-5{
+  background-image: linear-gradient(to right,rgb(250, 23, 23),rgb(247, 247, 18));
+  padding: 20px;
+  border-image: linear-gradient(to right,rgb(250, 23, 23),rgb(247, 247, 18));
+}
+.card {
+  border: none;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 1px 2px 5px black;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+#certificate{
+  background: linear-gradient(to right,rgb(250, 23, 23),rgb(247, 247, 18));
+}
+
+
+#contact {
+  background: linear-gradient(to right,rgb(250, 23, 23),rgb(247, 247, 18));
+  animation: fadeUp 1s ease;
+  padding-bottom: 70px;
+  box-shadow: 0px -1px px rgba(0, 0, 0, 0.15) inset;
+  border: ipx solid black;
+  border-image: linear-gradient(to left,rgb(250, 23, 23),rgb(247, 247, 18));
+  
+}
+
+#contact form {
+  animation: fadeUp 1.3s ease;
+}
+
+button {
+  border-radius: 25px !important;
+}
+
+.navbar {
+  backdrop-filter: blur(10px);
+  background: rgba(0, 0, 0, 0.4) !important;
+}
+
+.navbar-brand {
+  font-weight: 600;
+  color: #ffd6ff !important;
+}
+
+.nav-link {
+  color: #f0e8ff !important;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #fff4ff !important;
+  text-shadow: 0 0 8px #ffffff;
+}
+h4{
+  text-align: justify !important;
+}
